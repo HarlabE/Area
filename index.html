@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Area</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+      integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        padding: 0 50px;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 20px;
+        margin: 0 100px;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 50px;
+        align-items: center;
+      }
+      nav button {
+        background-color: #485c11;
+        padding: 10px 20px;
+        color: white;
+        border-radius: 20px;
+      }
+      .hero {
+        margin-top: 100px;
+        text-align: center;
+        position: relative;
+        font-family: "Crimson Text", serif;
+      }
+      .hero h1 {
+        font-size: 72px;
+        font-weight: 900;
+      }
+      .green {
+        width: 100%;
+        height: 200px;
+        background-color: #485c11;
+        border-radius: 20px;
+        position: absolute;
+        bottom: 0;
+        z-index: -10;
+      }
+      .fourth-section {
+        display: flex;
+        margin: 50px 0;
+        justify-content: space-between;
+        font-family: "DM Sans", sans-serif;
+      }
+      .fourth-section h5 {
+        margin: 20px 0;
+      }
+      .fourth-section p {
+        opacity: 0.7;
+        width: 250px;
+      }
+      .fourth-section div {
+        border-top: 1px solid black;
+        padding-top: 50px;
+      }
+      hr {
+        margin: 20px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Area</h1>
+        <ul>
+          <li>Benefits</li>
+          <li>Speculations</li>
+          <li>How-to</li>
+          <li>Contact Us</li>
+        </ul>
+
+        <button>Learn more &nearrow;</button>
+      </nav>
+      <section class="hero">
+        <h1>Browse Everything</h1>
+        <img src="images/Inner screen.png" alt="" />
+        <div class="green"></div>
+      </section>
+    </header>
+    <hr />
+    <main>
+      <section class="fourth-section">
+        <div>
+          <i class="fa-brands fa-squarespace"></i>
+          <h5>Amplify Insights</h5>
+          <p>
+            Unlock data-driven decisions with comprehensive analytics, revealing
+            key opportunities for strategic regional growth.
+          </p>
+        </div>
+        <div>
+          <i class="fa-solid fa-earth-americas"></i>
+          <h5>Control Your Global Presence</h5>
+          <p>
+            Manage and track satellite offices, ensuring consistent performance
+            and streamlined operations everywhere.
+          </p>
+        </div>
+        <div>
+          <i class="fa-solid fa-user"></i>
+          <h5>Remove Language Barriers</h5>
+          <p>
+            Adapt to diverse markets with built-in localization for clear
+            communication and enhanced user experience.
+          </p>
+        </div>
+        <div>
+          <i class="fa-solid fa-arrow-trend-up"></i>
+          <h5>Visualize Growth</h5>
+          <p>
+            Generate precise, visually compelling reports that illustrate your
+            growth trajectories across all regions.
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
